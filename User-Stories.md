@@ -38,6 +38,10 @@ So that I can easily log out to keep my information secure.
 # Reviews
 
 ### Create Review
-* As a logged in user currently on an `/example-movie-name` page I want to be able to write and add a review that will be associated with that movie.
+* As a logged in user I want to be able to write a review for a movie.
+  * When I'm on `/example-movie` page 
+    * I can click on a button that takes me to a general `/movie-review` page that has movie name already filled out.
+
+### Delete Review
 
 # Collections
