@@ -27,6 +27,7 @@
 * Reviews viewable publicly. 
 * Sort reviews by rating, date etc... 
 * Properties include: ReviewerId, Description, Rating (1-5), DateCreated.
+* Review will be written on its own `/review-entry`
 
 ## 6. Collections
 * Logged in users can have collections of movies where the user creates the title.
@@ -44,3 +45,4 @@
 
 ## 8. Bonus Features
 * Integrate a movie API
+* Integrate review writing into the Movie page itself with AJAX.
