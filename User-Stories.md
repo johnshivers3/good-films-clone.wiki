@@ -3,7 +3,7 @@
 ### Sign Up
 * As a new and incoming user, I want to be able to sign up for the website using a sign-up form.
   * When I'm on the `'/signup'` page:
-    * I would like to be able to enter my firstName, lastName, username, email, password, and confirm password in a clear and easy to follow form.
+    * I would like to be able to enter my firstName, lastName, email, password, and confirm password in a clear and easy to follow form.
     * Upon creating my new profile I would like to be logged in && like to able to see the `/main-page` with my name up top as a confirmation.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -11,11 +11,11 @@
 ### Logging in
 * As a recurring user, I want to be able to login for the website using a login form.
   * When I'm on the `/login` page:
-    * I would like to be able to enter my username && password in a clear and easy to follow form (with a login button).
+    * I would like to be able to enter my email && password in a clear and easy to follow form (with a login button).
     * Upon logging in I would like to be able to see the `/main-page` with my name up top as a confirmation.
   * When I enter invalid data on the login form:
-    * I would like to see 'INCORRECT PASSWORD' if password doesn't match the username.
-    * I would like to see 'INCORRECT USERNAME' if username doesn't exist.
+    * I would like to see 'INCORRECT PASSWORD' if password doesn't match the email.
+    * I would like to see 'INCORRECT EMAIL' if email doesn't exist.
 
  
 ### Logging out
