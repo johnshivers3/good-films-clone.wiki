@@ -16,20 +16,38 @@
   * When I enter invalid data on the login form:
     * I would like to see 'INCORRECT PASSWORD' if password doesn't match the username.
     * I would like to see 'INCORRECT USERNAME' if username doesn't exist.
+* As a GUEST user, I want to be able to view the website but NOT edit anything.
+ 
+### Logging out
+* As a recurring user, I want to be able to login out from the website using logout button.
+  * When logout button is clicked:
+    * I would like to be able to be redirected to /logout-confirmation page.
+    
 
 
-
-# Movies 
+# Movies (FUNCTIONALITY OF PAGE)
 
 ### 
 
 # Reviews
 
 ### Create Review
-* As a logged in user I want to be able to write a review for a movie.
-  * When I'm on `/example-movie` page 
-    * I can click on a button that takes me to a general `/movie-review` page that has movie name already filled out.
+* As a recurring user I want to be able to write a review for a movie.
+  * When I'm on `/${movie}` page 
+    * I can click on a REVIEW-MOVIE button it that takes me to `/${movie}/review` page where I can I can fill out my review.
+       * If I click SUBMIT REVIEW button it takes me to '/PAGE'
+       * If I click CANCEL button it takes me to '/PAGE'
+    * I can click on a THUMBS-UP button || a THUMBS-DOWN button.
 
 ### Delete Review
+* As a recurring user I want to be able to delete a review for a movie that I have written.
+  * When I'm on `/THE-REVIEW-PAGE` page 
+    * I can click on a EDIT/DELETE button it that takes me to `/${movie}/review` page where I can EDIT my previous review or DELETE it.
+       * If I click SUBMIT REVIEW button it takes me to '/PAGE'
+       * If I click CANCEL button it takes me to '/PAGE'
 
-# Collections
+
+## View SITE
+* As a recurring user OR a guest I want to be navigate through the site and see all the movies, its individual page and the main page.
+  * As a recurring user OR a guest I want to be see all reviews for all movie that have been written in DATE order.
+     * I want to be able to navigate through the reviews.
