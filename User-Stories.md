@@ -1,34 +1,22 @@
 # Users 
 
 ### Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+* As a new and incoming user, I want to be able to sign up for the website using a sign-up form.
   * When I'm on the /signup page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
+    * I would like to be able to enter my firstName, lastName, username, email, password, and confirm password in a clear and easy to follow form.
+    * Upon creating my new profile I would like to be logged in && like to able to see the /main-page-for-users-ONLY.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
 
-Log in
-As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-When I'm on the /login page:
-I would like to be able to enter my email and password on a clearly laid out form.
-I would like the website to log me in upon successful completion of the lob-up form.
-So that I can seamlessly access the site's functionality
-When I enter invalid data on the log-up form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data into.
-Demo User
-As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-When I'm on either the /signup or /login pages:
-I can click on a Demo User button to log me in and allow me access as a normal user.
-So that I can test the site's features and functionality without needing to stop and enter credentials.
-Log Out
-As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
-So that I can easily log out to keep my information secure.
+### Logging in
+* As a recurring user, I want to be able to login for the website using a login form.
+  * When I'm on the /login page:
+    * I would like to be able to enter my username && password in a clear and easy to follow form.
+    * Upon logging in I would like to be able to see the /main-page-for-${THAT USER}-ONLY.
+  * When I enter invalid data on the login form:
+    * I would like to see 'INCORRECT PASSWORD' if password doesn't match the username.
+    * I would like to see 'INCORRECT USERNAME' if username doesn't exist.
+
 
 
 # Movies 
