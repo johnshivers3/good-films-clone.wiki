@@ -19,9 +19,9 @@
 
  
 ### Logging out
-* As a recurring user, I want to be able to login out from the website using logout button.
+* As a recurring user, I want to be able to log out from the website using logout button.
   * When logout button is clicked:
-    * I would like to be able to be redirected to /logout-confirmation page.
+    * I would like to be able to be redirected to `/main-page`.
     
 ### Guest User
 * As a GUEST user, I want to be able to view the website but NOT edit anything.
@@ -48,6 +48,12 @@
        * If I click SUBMIT REVIEW button it takes me to '/PAGE'
        * If I click CANCEL button it takes me to '/PAGE'
 
+### Edit Review
+* As a recurring user I want to be able to edit a review for a movie that I have written.
+  * When I'm on `/THE-REVIEW-PAGE` page 
+    * I can click on a EDIT/DELETE button it that takes me to `/${movie}/review` page where I can EDIT my previous review or DELETE it.
+       * If I click SUBMIT REVIEW button it takes me to '/PAGE'
+       * If I click CANCEL button it takes me to '/PAGE'
 
 ## View SITE
 * As a recurring user OR a guest I want to be navigate through the site and see all the movies, its individual page and the main page.
