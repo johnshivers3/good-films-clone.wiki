@@ -16,7 +16,7 @@
 * Include a thumbs up and thumbs down vote. 
 
 ## 4. Users
-* Logged in users will have first name, last name, email, password, and an array for thumbs up and thumbs down. 
+* Logged in users will have first name, last name, username, email, password, and an array for thumbs up and thumbs down. 
 * Logged in Users can review movies as well as put them onto a 'watched' or 'to watch' list. 
 * Users can edit their own reviews. 
 * Tracks collections
