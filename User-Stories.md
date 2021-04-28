@@ -16,14 +16,16 @@
   * When I enter invalid data on the login form:
     * I would like to see 'INCORRECT PASSWORD' if password doesn't match the username.
     * I would like to see 'INCORRECT USERNAME' if username doesn't exist.
-* As a GUEST user, I want to be able to view the website but NOT edit anything.
+
  
 ### Logging out
 * As a recurring user, I want to be able to login out from the website using logout button.
   * When logout button is clicked:
     * I would like to be able to be redirected to /logout-confirmation page.
     
-
+### Guest User
+* As a GUEST user, I want to be able to view the website but NOT edit anything.
+  * I will know that I am a Guest User because it will say WELCOME GUEST USER && the login as well as the signup options will be visible. 
 
 # Movies (FUNCTIONALITY OF PAGE)
 
