@@ -36,7 +36,7 @@
 ### Create Review
 * As a recurring user I want to be able to write a review for a movie.
   * When I'm on `/${movie}` page 
-    * I can click on a REVIEW-MOVIE button it that takes me to `/${movie}/review` page where I can I can fill out my review.
+    * I can click on a REVIEW-MOVIE button it that takes me to `/${movie}/review` page where I can fill out my review.
        * If I click SUBMIT REVIEW button it takes me to '/PAGE'
        * If I click CANCEL button it takes me to '/PAGE'
     * I can click on a THUMBS-UP button || a THUMBS-DOWN button.
@@ -54,6 +54,30 @@
     * I can click on a EDIT/DELETE button it that takes me to `/${movie}/review` page where I can EDIT my previous review or DELETE it.
        * If I click SUBMIT REVIEW button it takes me to '/PAGE'
        * If I click CANCEL button it takes me to '/PAGE'
+
+
+# Collections
+
+### Create Collection
+* As a recurring user I want to be able to create a collection of movies.
+  * When I'm on my `/${profile}` page on 
+    * I can click on a CREATE-COLLECTION button it that takes me to `/create-collection` page where I can create a collection using a form.
+       * If I click SUBMIT COLLECTION button it takes me to '/${profile}' to view my collections.
+       * If I click CANCEL button it takes me to '/${profile}' without saving changes.
+
+### Delete Collection
+* As a recurring user I want to be able to delete collection that I have created.
+  * When I'm on `/${profile}` page 
+    * I can click on a EDIT/DELETE button it that takes me to `/edit-collection` page where I can EDIT my previous collection or DELETE it.
+       * If I click SUBMIT COLLECTION button it takes me to '/${profile}' to view changes
+       * If I click CANCEL button it takes me to '/${profile}' without saving changes.
+
+### Edit Collection
+* As a recurring user I want to be able to edit a collection that I have created.
+  * When I'm on `/${profile}` page 
+    * I can click on a EDIT/DELETE button it that takes me to `/edit-collection` page where I can EDIT my previous review or DELETE it.
+       * If I click SUBMIT COLLECTION button it takes me to '/${profile}' to view changes.
+       * If I click CANCEL button it takes me to '/${profile}' without saving changes.
 
 ## View SITE
 * As a recurring user OR a guest I want to be navigate through the site and see all the movies, its individual page and the main page.
