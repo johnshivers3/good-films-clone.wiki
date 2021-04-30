@@ -16,19 +16,19 @@ This page gives the option to log in at the top right and displays five movies f
 * `GET /`
 * `POST /login`
 
-## `/reviews`
+## `/create-reviews`
 
 This page displays a form with which a logged in user can craft a new Review, as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /review`
-* `POST /review`
+* `GET /create-review`
+* `POST /create-review`
 
-## `/collection`
+## `/create-collection`
 
 This page displays a form with which a logged in user can craft a new Collection, as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /collection`
-* `POST /collection`
+* `GET /create-collection`
+* `POST /create-collection`
 
 ## `/fauxtweets/:id`
 
