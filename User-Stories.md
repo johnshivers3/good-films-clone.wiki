@@ -10,8 +10,8 @@
 
 ### Logging in
 * As a recurring user, I want to be able to login for the website using a login form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email && password in a clear and easy to follow form (with a login button).
+  * When I'm on the `/main-page` page:
+    * I would like to be able to enter my email && password in a clear and easy to follow form (with a login button) on the top right.
     * Upon logging in I would like to be able to see the `/main-page` with my name up top as a confirmation.
   * When I enter invalid data on the login form:
     * I would like to see 'INCORRECT PASSWORD' if password doesn't match the email.
