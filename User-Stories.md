@@ -34,17 +34,16 @@
 # Reviews
 
 ### Create Review
-* As a recurring user I want to be able to write a review for a movie.
+* As a logged in user I want to be able to write a review for a movie.
   * When I'm on `/movies/:id` page 
     * I can click on a REVIEW-MOVIE button it that takes me to `/review` page where I can fill out my review, with movie auto-populated.
        * If I click SUBMIT REVIEW button it takes me to the `/movies/:id`;
        * If I click CANCEL button it takes me to `/movies/:id`
-    * I can click on a THUMBS-UP button || a THUMBS-DOWN button.
 
 ### Delete Review
 * As a logged in user I want to be able to delete a review for a movie that I have written.
   * When I'm `/movie/:id` or my `/user/:id` and see my own review:
-    * I can click on a EDIT/DELETE button that takes me to `/review/:id` page where I can delete it.
+    * I can click on a EDIT/DELETE button that takes me to a `/review/:id` page where I can delete it.
        * If I click SUBMIT REVIEW button it takes me back to previous screen.
        * If I click CANCEL button it takes me to back to previous screen.
 
