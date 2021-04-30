@@ -1,14 +1,5 @@
 # User-facing routes
 
-## `/login`
-
-### Log in page
-
-This page displays a log in form
-
-* `GET /login`
-* `POST /login`
-
 ## `/signup`
 
 This page displays a signup form.
@@ -20,9 +11,10 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays five movies for each genre and a grouping for highly rated. There will be a navigation bar with login/signup or logout buttons. Each movie will have stars to create/edit a review and the ability to see the number of reviews and average rating of each movie. 
+This page gives the option to log in at the top right and displays five movies for each genre and a grouping for highly rated. There will be a navigation bar with login/signup or logout buttons. Each movie will have stars to create/edit a review and the ability to see the number of reviews and average rating of each movie. 
 
 * `GET /`
+* `POST /login`
 
 ## `/reviews`
 
