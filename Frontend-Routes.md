@@ -21,6 +21,7 @@ This page gives the option to log in at the top right and displays five movies f
 This is the users profile page and will show that user's collections and reviews. 
 
 * `GET /profile/:id`
+* `DELETE /profile/:id`
 
 ## `/create-reviews`
 
@@ -29,12 +30,14 @@ This page displays a form with which a logged in user can craft a new Review, as
 * `GET /create-review`
 * `POST /create-review`
 
-## `/create-collection`
+## `/collection`
 
-This page displays a form with which a logged in user can craft a new Collection, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can craft/edit/delete a Collection, as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /create-collection`
-* `POST /create-collection`
+* `GET /collection`
+* `POST /collection`
+* `PUT /collection/:id`
+* `DELETE /collection/:id`
 
 ## `/fauxtweets/:id`
 
