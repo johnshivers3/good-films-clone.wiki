@@ -10,3 +10,5 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/reviews/:id`
   * `PUT /api/reviews/:id`
+  * `DELETE /api/reviews/:id`
+
