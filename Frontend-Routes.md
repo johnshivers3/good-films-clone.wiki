@@ -18,17 +18,19 @@ This page gives the option to log in at the top right and displays five movies f
 
 ## `/profile`
 
-This is the users profile page and will show that user's collections and reviews. 
+This is the users profile page and will show that user's collections and reviews. User's will have the option to delete their profile. 
 
 * `GET /profile/:id`
 * `DELETE /profile/:id`
 
-## `/create-reviews`
+## `/review`
 
-This page displays a form with which a logged in user can craft a new Review, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can craft/edit/delete a Review, as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /create-review`
-* `POST /create-review`
+* `GET /review`
+* `POST /review`
+* `PUT /review/:id`
+* `DELETE /review/:id`
 
 ## `/collection`
 
@@ -38,13 +40,3 @@ This page displays a form with which a logged in user can craft/edit/delete a Co
 * `POST /collection`
 * `PUT /collection/:id`
 * `DELETE /collection/:id`
-
-## `/fauxtweets/:id`
-
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
-
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
