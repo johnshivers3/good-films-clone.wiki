@@ -18,9 +18,17 @@ This page gives the option to log in at the top right and displays five movies f
 
 ## `/reviews`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can craft a new Review, as well as a navigation bar with login/signup or logout buttons.
 
-* `POST /reviews`
+* `GET /review`
+* `POST /review`
+
+## `/collection`
+
+This page displays a form with which a logged in user can craft a new Collection, as well as a navigation bar with login/signup or logout buttons.
+
+* `GET /collection`
+* `POST /collection`
 
 ## `/fauxtweets/:id`
 
