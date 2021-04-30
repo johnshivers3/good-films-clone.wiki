@@ -16,6 +16,12 @@ This page gives the option to log in at the top right and displays five movies f
 * `GET /`
 * `POST /login`
 
+## `/movie`
+
+This page shows the information for each movie and the reviews will be underneath. 
+
+* `GET /movie/:id`
+
 ## `/profile`
 
 This is the users profile page and will show that user's collections and reviews. User's will have the option to delete their profile. 
