@@ -16,6 +16,12 @@ This page gives the option to log in at the top right and displays five movies f
 * `GET /`
 * `POST /login`
 
+## `/profile`
+
+This is the users profile page and will show that user's collections and reviews. 
+
+* `GET /profile/:id`
+
 ## `/create-reviews`
 
 This page displays a form with which a logged in user can craft a new Review, as well as a navigation bar with login/signup or logout buttons.
