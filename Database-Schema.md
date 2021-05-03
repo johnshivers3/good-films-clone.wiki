@@ -18,6 +18,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
+| description | string    | not null,             |
 | director    | string    | not null,             |
 | genre       | string    | not null,             |
 | actors      | string    | not null,             |
