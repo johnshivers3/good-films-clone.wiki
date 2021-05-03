@@ -19,7 +19,7 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | description | string    | not null,             |
-| director    | string    | not null,             |
+| directors    | string    | not null,             |
 | genre       | string    | not null,             |
 | actors      | string    | not null,             |
 | releaseDate | datetime  | not null,             |
