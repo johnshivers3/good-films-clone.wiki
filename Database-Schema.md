@@ -1,6 +1,6 @@
 # **Database Schema**
 
-## `users`
+## `Users`
 
 | column name     | data type | details                         |
 |-----------------|-----------|---------------------------------|
@@ -12,7 +12,7 @@
 | updated-at      | datetime        | not null                  |
 | hashedPassword  | string.binary   | not null                  |
 
-## `movies`
+## `Movies`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -26,7 +26,7 @@
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-## `reviews`
+## `Reviews`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -41,7 +41,7 @@
 * `userId` references `users` table
 * `movieId` references `movies` table
 
-## `collections`
+## `Collections`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -52,7 +52,7 @@
 | updated-at    | datetime  | not null                       |
 
 * `userId` references `users` table
-## `moviesCollections`
+## `Movies_Collections`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
