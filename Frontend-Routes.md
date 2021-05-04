@@ -1,13 +1,13 @@
 # User-facing routes
 
-## `/signup`
+## `/users/register`
 
-This page displays a signup form.
+This page displays a register form.
 
 ### Sign up page
 
-* `GET /signup`
-* `POST /signup`
+* `GET /users/register`
+* `POST /users/register`
 
 ## `/`
 
