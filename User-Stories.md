@@ -1,9 +1,9 @@
 # Users 
 
-### Sign Up
-* As a new and incoming user, I want to be able to sign up for the website using a sign-up form.
-  * When I'm on the `'/signup'` page:
-    * I would like to be able to enter my firstName, lastName, email, password, and confirm password in a clear and easy to follow form.
+### Register
+* As a new and incoming user, I want to be able to register for the website using a form.
+  * When I'm on the `'/register'` page:
+    * I would like to be able to enter my firstName, lastName, email, password, and confirm password in a clear and easy-to-follow form.
     * Upon creating my new profile I would like to be logged in && like to able to see the `/main-page` with my name up top as a confirmation.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
