@@ -4,7 +4,7 @@
 
 This page displays a register form.
 
-### Sign up page
+### Register page
 
 * `GET /users/register`
 * `POST /users/register`
